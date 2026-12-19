@@ -13,6 +13,32 @@ PLEASE SUPPORT ME Buy Me a Coffee.
 
 
 
+FOR WHAT IT DOES VISIT https://www.youtube.com/watch?v=g5T56-fuOwI
+
+HOW TO INSTALL
+
+GO inside each folder. then on the top bar type in CMD then enter, then run this command
+
+
+
+npm install && npm run build && lms dev --install
+
+
+To explain a bit more to make it beginner friendly. You will download the file, unzip it. Better to Put these unzip files in the LM studio Directory. name it something random. 
+Then click and open one and on the folder address highlight everything which means for example C:/program files/ lm_studio. You will have to highlight everything and Replace with cmd then press enter. It will open up command prompt then run this command 
+
+npm install && npm run build && lms dev --install
+
+You will have to do for every single plugin. and after that it should appear on the side of LM studio.
+
+
+
+
+
+ALL done ENJOY. 
+
+
+
 # LM Studio Local Agent Plugin Suite
 
 A collection of modular **TypeScript plugins for LM Studio** (`@lmstudio/sdk`) designed to give local AI models web research, computer control, persistent memory handoff, Blender 3D creation, and local media generation.
