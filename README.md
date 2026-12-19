@@ -1,3 +1,9 @@
+
+[![Support on Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20me-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/dovakin82914)
+
+
+
+
 # LM Studio Local Agent Plugin Suite
 
 A collection of modular **TypeScript plugins for LM Studio** (`@lmstudio/sdk`) designed to give local AI models web research, computer control, persistent memory handoff, Blender 3D creation, and local media generation.
